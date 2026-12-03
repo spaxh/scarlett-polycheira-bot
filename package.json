@@ -1,0 +1,37 @@
+{
+  "name": "scarlett-polycheira-bot",
+  "version": "1.0.0",
+  "description": "Scarlett Polycheira — a anfitriã do servidor Home",
+  "main": "./src/index.js",
+  "private": false,
+  "scripts": {
+    "start": "node .",
+    "dev": "node --watch .",
+    "test": "node scripts/check.js && node --test test/*.test.js",
+    "cargos:limpar": "node scripts/limpar-cargos.js",
+    "casa:montar": "node scripts/montar-casa.js",
+    "natal:montar": "node scripts/natal-montar.js",
+    "quintal:montar": "node scripts/montar-quintal.js",
+    "paineis:montar": "node scripts/montar-paineis.js",
+    "natal:arte": "python3 scripts/arte/natal.py",
+    "service:install": "bash scripts/service.sh install",
+    "service:uninstall": "bash scripts/service.sh uninstall",
+    "service:status": "bash scripts/service.sh status",
+    "service:logs": "bash scripts/service.sh logs",
+    "service:restart": "bash scripts/service.sh restart"
+  },
+  "author": "spaxh",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@discordjs/voice": "^0.19.2",
+    "@napi-rs/canvas": "^1.2.1",
+    "@snazzah/davey": "^0.2.0",
+    "discord.js": "^14.28.1",
+    "dotenv": "^17.4.2",
+    "ffmpeg-static": "^5.3.0",
+    "mongoose": "^8.24.12"
+  }
+}

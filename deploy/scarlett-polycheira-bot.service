@@ -1,0 +1,12 @@
+[Unit]
+Description=Scarlett Polycheira (bot do Home)
+After=network-online.target
+
+[Service]
+WorkingDirectory=__PROJECT_DIR__
+ExecStart=__NODE__ .
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target
